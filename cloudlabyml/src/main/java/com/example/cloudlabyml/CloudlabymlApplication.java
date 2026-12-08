@@ -44,6 +44,15 @@ class Student{
 	private long id;
 	private String name;
 	private String course;
+	private String address;
+
+	public String getAddress() {
+		return address;
+	}
+
+	public void setAddress(String address) {
+		this.address = address;
+	}
 
 	public long getId() {
 		return id;
