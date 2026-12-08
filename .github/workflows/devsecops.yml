@@ -9,7 +9,7 @@ jobs:
     runs-on: ubuntu-latest
     defaults:
       run:
-        working-directory: ousl-project   # folder with pom.xml and Dockerfile
+        working-directory: cloudlabyml   # folder with pom.xml and Dockerfile
 
     steps:
       - name: Checkout Code
